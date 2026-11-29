@@ -80,7 +80,9 @@ Without `/inheritance:r`, every domain user would still be able to read the HR f
 Standard users can't sign in to a domain controller, so I couldn't just log in as Priya and try. Instead I used **Effective Access**: Properties, Security, Advanced, Effective Access, then choose a user.
 
 - **pshah** (Sales) on the HR folder: almost everything denied.
+![helenlab.AD users](/images/pshah_access.png)
 - **jsmith** (HR Manager) on the HR folder: read, write and delete allowed.
+![helenlab.AD users](/images/jsmith_access.png)
 
 I also checked the permissions from PowerShell:
 
