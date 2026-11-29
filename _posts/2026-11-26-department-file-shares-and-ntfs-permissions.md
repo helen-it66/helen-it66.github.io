@@ -79,10 +79,12 @@ Without `/inheritance:r`, every domain user would still be able to read the HR f
 
 Standard users can't sign in to a domain controller, so I couldn't just log in as Priya and try. Instead I used **Effective Access**: Properties, Security, Advanced, Effective Access, then choose a user.
 
-- **pshah** (Sales) on the HR folder: almost everything denied.
-![helenlab.AD users](/images/pshah_access.png)
+- **pshah** (Sales) on the HR folder: every permission denied by the NTFS file permissions.
+![Effective access for Priya Shah on the HR share](/images/pshah_access.png)
+
 - **jsmith** (HR Manager) on the HR folder: read, write and delete allowed.
-![helenlab.AD users](/images/jsmith_access.png)
+![Effective access for Jane Smith on the HR share](/images/jsmith_access.png)
+Jane has **Delete** but not **Delete subfolders and files**. That's expected: the second one is only part of Full Control. She can still delete HR files, because Modify gives her Delete on every item inside the folder.
 
 I also checked the permissions from PowerShell:
 
