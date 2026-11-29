@@ -122,7 +122,7 @@ function Write-Log {
 
 A sample of the log:
 
-![helenlab.AD users](/images/file_log.png)
+![File Log](/images/file_log.png)
 
 The one rule I followed throughout: **the password is never logged**. Logs are read by many people, so a password in a log is a password exposed.
 
