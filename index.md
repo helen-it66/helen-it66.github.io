@@ -24,7 +24,7 @@ In my home lab, I'm building the IT environment for **Northfield Supply**, a fic
 <p class="intro-links">
   <a class="button" href="{{ '/lab.html' | relative_url }}">Start with the lab series</a>
   <a href="{{ '/about.html' | relative_url }}">About me</a>
-  <a href="[https://www.linkedin.com/in/your-linkedin-handle](https://www.linkedin.com/in/helen-gerschkow-44ab2288/)">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/helen-gerschkow-44ab2288/">LinkedIn</a>
   <a href="https://github.com/helen-it66">GitHub</a>
 </p>
 
