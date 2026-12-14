@@ -1,0 +1,123 @@
+---
+# Front matter (these dashes) is required so Jekyll processes this file.
+---
+
+// ---------- Colours and fonts (set before importing Minima) ----------
+$brand-color:      #1d5fd1;   // links and accents
+$text-color:       #1f2328;
+$grey-color:       #6a737d;
+$content-width:    760px;
+
+@import "minima";
+
+// ---------- Site header ----------
+.site-header {
+  border-top: 5px solid $brand-color;
+}
+.site-title,
+.site-title:visited {
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+// ---------- Homepage intro ----------
+.intro {
+  background: #f3f7fd;
+  border: 1px solid #dbe6f7;
+  border-radius: 10px;
+  padding: 24px 28px 8px;
+  margin-bottom: 40px;
+
+  p { font-size: 17px; }
+}
+
+.skill-tags span {
+  display: inline-block;
+  margin: 0 6px 8px 0;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid #c9d8f0;
+  color: #24456e;
+  font-size: 13px;
+}
+
+.intro-links a {
+  display: inline-block;
+  margin: 0 16px 10px 0;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.intro-links a.button {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 6px;
+  background: $brand-color;
+  color: #fff;
+  &:hover { background: darken($brand-color, 8%); text-decoration: none; }
+}
+
+// ---------- Post list ----------
+.post-list-heading {
+  font-size: 22px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: $grey-color;
+}
+.post-list > li {
+  padding: 4px 0 22px;
+  border-bottom: 1px solid #eaecef;
+  &:last-child { border-bottom: none; }
+}
+.post-list h3 {
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 6px;
+
+  .post-link,
+  .post-link:visited { color: $text-color; }
+  .post-link:hover { color: $brand-color; text-decoration: none; }
+}
+.post-list p {            // the excerpt under each title
+  color: #444d56;
+  font-size: 15px;
+  margin-bottom: 0;
+}
+
+// ---------- Inside posts ----------
+.post-content {
+  h2 {
+    margin-top: 36px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #eaecef;
+  }
+
+  img {
+    display: block;
+    margin: 20px auto;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+}
+
+pre, code {
+  border-radius: 6px;
+}
+pre {
+  padding: 12px 16px;
+}
+
+// ---------- Symptom / Cause / Fix / Lesson boxes ----------
+// Use by putting {: .callout .symptom} on the line right after a paragraph.
+.callout {
+  padding: 10px 16px;
+  border-left: 4px solid;
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 12px;
+}
+.callout.symptom { border-color: #d73a49; background: #fdf1f2; }
+.callout.cause   { border-color: #e3a008; background: #fdf8ea; }
+.callout.fix     { border-color: #22863a; background: #eff8f1; }
+.callout.lesson  { border-color: $brand-color; background: #eef4fc; }
